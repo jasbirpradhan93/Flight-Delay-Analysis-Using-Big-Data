@@ -99,7 +99,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## 👩‍💻 Author
 
-**Anushka Garg**
-GitHub: [@anushkagarg-30](https://github.com/anushkagarg-30)
+**Jasbir Pradhan**
+GitHub: [@jasbirpradhan93](https://github.com/jasbirpradhan93)
 
 ```
